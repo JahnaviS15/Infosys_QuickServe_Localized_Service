@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Infosys_QuickServe_Localized_Service/static/css/main.88ea48de.css",
+    "main.js": "/Infosys_QuickServe_Localized_Service/static/js/main.227add6d.js",
+    "index.html": "/Infosys_QuickServe_Localized_Service/index.html",
+    "main.88ea48de.css.map": "/Infosys_QuickServe_Localized_Service/static/css/main.88ea48de.css.map",
+    "main.227add6d.js.map": "/Infosys_QuickServe_Localized_Service/static/js/main.227add6d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.88ea48de.css",
+    "static/js/main.227add6d.js"
+  ]
+}
